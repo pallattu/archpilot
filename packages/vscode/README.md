@@ -67,3 +67,10 @@ Right-click any repository in the **ArchPilot sidebar** or directly in the **VS 
 
 - [GitHub Repository](https://github.com/pallattu/archpilot)
 - [Report an Issue](https://github.com/pallattu/archpilot/issues)
+
+## Audit disclaimer and offline privacy
+
+ArchPilot is a personal, noncommercial open-source project operated by Jacob George (not a registered legal entity), licensed under MIT and provided **"AS IS"** without warranty or SLA.
+
+- Security, CVE, and architecture scores are heuristic engineering aids. They are not a formal security audit, penetration test, or compliance certification.
+- ArchPilot runs locally and offline with zero telemetry and no required API keys.
