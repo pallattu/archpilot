@@ -176,3 +176,7 @@ ArchPilot is a personal, noncommercial open-source project operated by Jacob Geo
 
 - Security, CVE, and architecture scores are heuristic engineering aids. They are not a formal security audit, penetration test, or compliance certification.
 - ArchPilot runs locally and offline with zero telemetry and no required API keys.
+
+## Accessibility
+
+See the [accessibility statement](ACCESSIBILITY.md) for our accessibility target and how to report barriers.
